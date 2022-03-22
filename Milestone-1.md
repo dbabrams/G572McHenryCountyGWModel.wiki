@@ -13,7 +13,7 @@ While not necessary to complete by 4/8, each student should set a goal to make s
 1. The specific MODFLOW package used to add data to the model
 2. A summary of the data (either in map or time series form)
 3. Uncertainties in the data
-4. Source of the data (in this case, it will always be Meyer et al. 2013: IDEALS @ Illinois: Groundwater Simulation Modeling and Potentiometric Surface Mapping, McHenry County, Illinois)
+4. Source of the data (in this case, it will always be Meyer et al. 2013: [Groundwater Simulation Modeling: McHenry County](https://www.ideals.illinois.edu/handle/2142/50040))
 
 In addition to the package, each student will select one of three background topics and create a tab for this in GitHub's Wiki. Background topics should include:
 1)	Discussion of the geology in McHenry County
