@@ -1,0 +1,22 @@
+# **G572 Group Project Spring 2022**
+This semester, we will be creating maps (and perhaps an animation? Time will tell) of chloride accumulation originating from road salt applications in the shallow aquifers of McHenry County. This will be conducted in three phases:
+1)	Model development (Part 1 Due 4/5)
+2)	Model troubleshooting, calibration, and preparation of chloride data (Part 2 Due 4/15)
+3)	Solute transport - chloride (Part 3 Due 5/4)
+
+## Group Project Part 1: Due 4/8
+
+Each student will serve as lead on the development of one of three MODFLOW packages. Collaboration is strongly encouraged since every student will face similar difficulties.
+1)	By 4/8, each student should set a goal to prepare a file to be read into FloPy. Specifically, each student should ensure that FloPy reads in this prepared file and writes the appropriate MODFLOW package. It is not essential that the MODFLOW model successfully runs at this stage; just that files are written
+
+While not necessary to complete by 4/8, each student should set a goal to make significant progress on updates to the Wiki page on GitHub:
+2)	For their specific package, each student will create a tab on the Wiki page and discuss:
+a.	 The specific MODFLOW package used to add data to the model
+b.	 A summary of the data (either in map or time series form)
+c.	Uncertainties in the data
+d.	Source of the data (in this case, it will always be Meyer et al. 2013: IDEALS @ Illinois: Groundwater Simulation Modeling and Potentiometric Surface Mapping, McHenry County, Illinois)
+
+In addition to the package, each student will select one of three background topics and create a tab for this in GitHub's Wiki. Background topics should include:
+1)	Discussion of the geology in McHenry County
+2)	Water supply and ecological concerns in McHenry County
+3)	A discussion of water level and water quality monitoring in McHenry County
