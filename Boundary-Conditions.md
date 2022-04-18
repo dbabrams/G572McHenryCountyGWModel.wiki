@@ -12,5 +12,7 @@ In the groundwater flow model, all streams that were third-order or greater were
 
 Unlike river cells, drain cells can only remove water from an aquifer. They are used to represent a variety of features that should not lose water to an aquifer, including low order streams which do not have sufficient quantities of water to substantially recharge an aquifer. It is also common modeling practice to apply drain cells at or near land surface in areas where low permeable material is at land surface; if this is not conducted in a model, heads tend to mound above land surface unrealistically. A third application of drain cells is often to set heads in urban areas with substantial drainage networks; however, these networks are frequently leaky and the ISWS is currently hypothesizing that these could indeed be areas of (accidental) anthropogenic recharge- hence drain cells would not be appropriate.
 
+![](https://github.com/dbabrams/G572McHenryCountyGWModel/blob/main/photos/FloPyModelingProcess.png)
+
 ## References
 Meyer, Scott C.; Roadcap, George C.; Lin, Yu-Feng; Abrams, Daniel B. (2013). Groundwater Simulation Modeling and Potentiometric Surface Mapping, McHenry County, Illinois. CR2013-06. Illinois State Water Survey, Champaign IL
