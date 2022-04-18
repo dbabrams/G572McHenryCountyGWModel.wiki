@@ -1,1 +1,2 @@
-To be added by Abrams
+# Overview
+The groundwater flow model extends over all of McHenry County, with a uniform grid spacing of 625 feet throughout. The model also contains 10 layers, with the upper nine representing glacial material and the 10th layer representing weathered bedrock. The flow model is steady state. 
