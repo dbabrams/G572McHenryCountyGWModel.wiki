@@ -1,0 +1,3 @@
+	A time series was created for pumping in McHenry County (Figure 1).The model only use the current stress period 60. The entire series is presented as Figure 1. The current stress period is 2020-2025 which is stress period 60 since the beginning of record in 1863.
+	**Figure 1**
+https://github.com/dbabrams/G572McHenryCountyGWModel/commit/0554779dd3b62a744dbdbdeeb81e7ac28eec376e#diff-05c85e9f64c8354b49327782f9004ef0d5bf6395e778a7c9927aa5bea4f1d923
