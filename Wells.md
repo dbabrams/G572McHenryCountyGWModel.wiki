@@ -15,7 +15,7 @@ The map is representative of the current stress period, 2020-2025. These data we
 file to match the file input requirements of wells input for Modflow in Flopy. While this approach sacrifices some aesthetics in Python use, 
 it does result in a simple portable data input process.
 
-**FIGURER 2**
+**FIGURE 2**
 
 ![](https://raw.githubusercontent.com/dbabrams/G572McHenryCountyGWModel/0554779dd3b62a744dbdbdeeb81e7ac28eec376e/photos/Fig2wells.png)
 
