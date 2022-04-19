@@ -2,3 +2,19 @@ The United States Geological Service (USGS) has conducted research (2010) under 
 
 **Figures 1-3 Chloride Nationwide form Coles et al, 2012.**
 ![](https://raw.githubusercontent.com/dbabrams/G572McHenryCountyGWModel/9396c9925f988890455e86c64846cfc4c76f7055/photos/ecologyfig1.png)
+
+For those wishing to do a deep dive into a USGS detailed report with a focus on high salt loading snow belt effects on surface water toxicity the author suggests Corsii et al.,  2010 and 2015. Returning to the simpler historical perspective, sources of chloride in warm and all climates include leakage of sewage, septage, fertilizer, swimming pools, and use of water softeners and bleaches. The correlation with urban development is believed to correspond with enlargement of impervious area which leads to both greater winter deicing and altered biogeochemical watershed processes. A Table of proximate ecological effects of salt accumulation from literature is presented in Table 1 below.
+
+![](https://raw.githubusercontent.com/dbabrams/G572McHenryCountyGWModel/9396c9925f988890455e86c64846cfc4c76f7055/photos/ecotable1.png)
+
+
+In 2018 an article used the term “Freshwater Salinization Syndrome” (Kaushal et al., 2018). There is a history of hypotheses about the degradation of urban waters since the 1960s which has largely occurred in the presence of the Clean Water Act in which many streams  and lakes have not become fishable or swimmable. A generation of scientific literature has addressed this issue with optimism, money, green infrastructure and many other resources with the result that things are not much better. The urban stream syndrome exists, but perhaps the cause and solution (restoration and green infrastructure) were not properly understood. “Freshwater Salinization Syndrome” is a geochemical hypothesis about why degradation is occurring in freshwater systems and how the expansion of urban areas provides an environment for this degradation. In the initial phase there is a shift to acid conditions in response to chloride and other urban runoff dissolved species and then a shift to an alkaline response as the urban environment respond to acid pulses.
+
+
+The Author cautions that this is a hypothesis and only time and data will validate these ideas. Kaushal enjoys a lot of recognition and publications at present, and the cost of accepting a credible but wrong hypothesis is another two decades wasted on the trail to sustainability. Urban Stream Syndrome is easy. We can solve water problems by traditional civil engineering with different goals. USGS has established that dissolved salt accumulation in urban areas and waters  is local, regional, and continental  in scale. Freshwater Salinization may require we change civilization’s urban infrastructure to conserve and not degrade water geochemical resource reservoirs (lakes, streams, and groundwater). It is a useful concept to know and question, but will stir much controversy amongst everyone that has a stake in other ideas and solutions. The author also thinks that an extended discussion of Kaushal is beyond the scope of this wiki, and refers the interested reader to the literature.
+
+**Figure 4-Diagram Model of Coupled Freshwater Salinization/Alkalization Process from Kaushal et al., 2018**
+
+![](https://raw.githubusercontent.com/dbabrams/G572McHenryCountyGWModel/9396c9925f988890455e86c64846cfc4c76f7055/photos/ecologyfig4.png)
+
+
