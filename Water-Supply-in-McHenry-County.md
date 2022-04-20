@@ -4,15 +4,18 @@ McHenry Co. is dependent on groundwater for its water supply. Apparently there i
 ## 2013 Report
 The model output (in this reference report) demonstrates that deep aquifer acquisition will result in much greater drawdown in shallower aquifers. This results because the tight capping of the deep sandstone by impermeable confining layers limits replenishing water  to distant infiltration and slow lateral movement. The response is that shallower aquifers will likely be replenished by more rapid transport of water to the aquifer in reduced seepage to rivers and lakes because of  captured streamflow and water transport through leaky aquitards (Myer et al., 2013). This may be expected to reduce the scale of aquatic ecosystems including wetlands, lake depths, and stream flows in the county.  By 2050 the need is expected to increase by 38%-175% (LRI-MRI scenarios are 31.5-67.9 MGPD. ). One is left thinking that pumping water from deeper aquifers could be catastrophic for adjacent counties (dissolved arsenic and mineralization) and that increasing pumping in surficial wells may cause much drawdown in surface streams and lakes. Below are three figures. Figure 1 portrays natural groundwater seepage reduction in McHenry Co. watersheds in 2009 due to all wells. Figures 2 and 3 portrays the same reduction for the LRI and MRI scenarios in 2050. Note that these include 28% of the total from deep aquifers.
 
-Note, all figures from Meyer et al., 2013
+Note, all figures from Meyer et al., 2013.
 
 **Figure 1**
+
 ![](https://raw.githubusercontent.com/dbabrams/G572McHenryCountyGWModel/ab059c9da8c00ef84d722f96fe3c89cb1d187571/photos/wiki2009natdis.png)
 
 **Figure 2**
+
 ![](https://raw.githubusercontent.com/dbabrams/G572McHenryCountyGWModel/ab059c9da8c00ef84d722f96fe3c89cb1d187571/photos/wikilrinatdis.png)
 
 **Figure 3**
+
 ![](https://raw.githubusercontent.com/dbabrams/G572McHenryCountyGWModel/ab059c9da8c00ef84d722f96fe3c89cb1d187571/photos/wikimrinatdis.png)
 
 ## Conclusion 
