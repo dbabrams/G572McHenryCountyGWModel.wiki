@@ -19,13 +19,11 @@ Note, all figures from Meyer et al., 2013.
 ![](https://raw.githubusercontent.com/dbabrams/G572McHenryCountyGWModel/ab059c9da8c00ef84d722f96fe3c89cb1d187571/photos/wikimrinatdis.png)
 
 ## Conclusion 
-The author suggested that McHenry County consider phasing in Lake Michigan withdrawal by 2030-2050. This should be of great concern for the residents of McHenry County. It may be possible that communities going offline on groundwater may give the Ironton-Galesville a few years of viability that could be used to better assess the risks of multi-aquifer well flow and growth associated needs There is also the risk of changing availability of Lake Michigan withdrawals (currently several hundred MGD out of 1700 MGD total allocated to North East  Illinois, video 2). If McHenry County waits 10 years to get in line for Lake Michigan Water, there is also risk of what is available to those whom share the end of that line. The county might spend one year evaluating: viability of aquifer and multi-aquifer wells as well as future demand relief by other communities shifting their water supply to Lake Michigan. Alternative surficial fresh water resources and treatment, and the plan and expenses of Lake Michigan pipeline at the end of that year, as well as preserving their place in line might be a very valuable action.
+McHenry County is in the process of planning their future water supply. The least intensive option appears to present the least risk, but also represents the less economic and community growth. Nonboring communities and counties are planning on decreasing groundwater  and increasing Lake Michigan withdrawals. This Wiki documents the development of shallow aquifer groundwater model to assist McHenry County with their water planning needs and policies.
 
 ## References
+Abrams D. (video 2). Pre-empting a water crisis in northeastern Illinois. a Presentation by Dr. Daniel Abrams, Video Presentation at https://www.youtube.com/watch?v=kwxmYpyRf6k
+
 Meyer S. Abrams D. st al.  (2013). Groundwater Simulation Modeling and Potentiometric Surface Mapping, McHenry County, Illinois. Illinois Water Survey. Contract Report 2013-06
 
-Abrams D. (video 1). Risk to Sandstone Supply in McHenry County, a Presentation by Dr. Daniel Abrams, Video Presentation at https://www.youtube.com/watch?v=oGkcDLS9QY0
 
-Abrams D. (video 2). Pre-empting a water crisis in northeastern Illinois. a Presentation by Dr. Daniel Abrams, Video Presentation at https://www.youtube.com/watch?v=kwxmYpyRf6k 
-
-Abrams D. et. al. Changing Groundwater Levels in the Sandstone Aquifers of Northern Illinois and Southern Wisconsin: Impacts on Available Water Supply. Illinois State Water Survey. Prairie Research Institute. Contract Report 2015-02.  
