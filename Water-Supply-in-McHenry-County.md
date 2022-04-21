@@ -19,7 +19,7 @@ Note, all figures from Meyer et al., 2013.
 ![](https://raw.githubusercontent.com/dbabrams/G572McHenryCountyGWModel/ab059c9da8c00ef84d722f96fe3c89cb1d187571/photos/wikimrinatdis.png)
 
 ## Conclusion 
-McHenry County is in the process of planning their future water supply. The least intensive option appears to present the least risk, but also represents the less economic and community growth. Nonboring communities and counties are planning on decreasing groundwater  and increasing Lake Michigan withdrawals. This Wiki documents the development of shallow aquifer groundwater model to assist McHenry County with their water planning needs and policies.
+McHenry County is in the process of planning their future water supply. The least intensive option appears to present the least risk, but also represents less economic and community growth. Some neighnboring communities and counties are planning on decreasing groundwater withdrawal and increasing Lake Michigan withdrawals. This Wiki documents the development of shallow aquifer groundwater model to assist McHenry County with their water planning needs and policies.
 
 ## References
 Abrams D. (video 2). Pre-empting a water crisis in northeastern Illinois. a Presentation by Dr. Daniel Abrams, Video Presentation at https://www.youtube.com/watch?v=kwxmYpyRf6k
