@@ -1,5 +1,6 @@
 ### parameter overview here
+## Model Discretization
 ## Layer Elevations
-## Layer Hydraulic Conductivity
+## Hydraulic Conductivity
 ## Boundary Conditions
-## Pumping
+## Pumping Considerations
