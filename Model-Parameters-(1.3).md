@@ -26,6 +26,18 @@ S-N cross section of eastern McHenry County (column 220 of the Groundwater Vista
 <p align="center">
 S-N cross section of western McHenry County (column 65 of the Groundwater Vistas model). Depicted are the nine hydrostratigraphic layers and their elevations that were considered in our model. Green layers represent areas of low hydraulic conductivity; gray layers have high hydraulic conductivity.
 </p>
+<p align="center">
+<img src="https://github.com/dbabrams/G572McHenryCountyGWModel/blob/develop_annie/images/top_el_map.png" height="500">
+</p>
+<p align="center">
+The elevation of the top layer used for our model is shown above, along with locations of major waterways.
+</p>
+<p align="center">
+<img src="https://github.com/dbabrams/G572McHenryCountyGWModel/blob/develop_annie/images/bottom10_el_map.png" height="500">
+</p>
+<p align="center">
+The elevation of the bottom of layer 10 (bedrock elevation) used for our model. The eastern dip of the bedrock stands out, as well as the existence of several bedrock valleys in the western part of the county.
+</p>
 
 # Boundary Conditions
 # Hydraulic Conductivity
