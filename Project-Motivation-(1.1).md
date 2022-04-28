@@ -7,5 +7,9 @@ The Paleozoic rocks (under the Quaternary sediments) consist of intermittent per
 ***
 ## Figures
 ![](https://github.com/dbabrams/G572McHenryCountyGWModel/blob/develop_annie/images/stratigraphy.png)
+![](https://github.com/dbabrams/G572McHenryCountyGWModel/blob/develop_annie/images/north_we.png)
+![](https://github.com/dbabrams/G572McHenryCountyGWModel/blob/develop_annie/images/south_we.png)
+![](https://github.com/dbabrams/G572McHenryCountyGWModel/blob/develop_annie/images/east_sn.png)
+![](https://github.com/dbabrams/G572McHenryCountyGWModel/blob/develop_annie/images/west_sn.png)
 # Local Water Supply
 # Discussion of Water Quality
