@@ -1,5 +1,5 @@
 # FloPy
-# Model Calibration
+# Head Calibration
 After all thehydrological Data was added flow model componenet was calibrated.
 
 The follong Figures illustrate the model before calibration and after trimming the top 3 layers
