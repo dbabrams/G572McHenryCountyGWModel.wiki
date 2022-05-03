@@ -57,5 +57,9 @@ Unlike river cells, drain cells can only remove water from an aquifer. They are 
 
 ## References
 Meyer, Scott C.; Roadcap, George C.; Lin, Yu-Feng; Abrams, Daniel B. (2013). Groundwater Simulation Modeling and Potentiometric Surface Mapping, McHenry County, Illinois. CR2013-06. Illinois State Water Survey, Champaign IL
-# Hydraulic Conductivity
+# Hydraulic Conductivity in the model
+The MODFLOW package used to incorporate the hydraulic conductivity (K) into the model is ModflowLpf. This package creates a flopy layer property flow object from the K. The data consists of vertical and horizontal K where the entire face of the discretized cube is represented by a specific K. This leads to uncertainties because even within the faces of the discretized cubes, there will be variations in K. There is also uncertainty in the way that we represent K in the top layers of the model (Figure 4). Tile drains are sources of high drainage to help negate standing water in agricultural and general fields. There is uncertainty as to where and how much K the tile drains have in the model. There are general assumptions being made about how tile drains should be represented in the model that creates uncertainty.
+![image](https://user-images.githubusercontent.com/97977450/162376854-3b92133e-4e03-4b14-a6ba-0089db86fef0.png)
+
+**Figure 4. Discretized hydraulic conductivity of the surface layer of McHenry county.**
 # Pumping Considerations
