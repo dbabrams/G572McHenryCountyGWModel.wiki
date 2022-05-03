@@ -1,4 +1,17 @@
 # Chloride Infiltration/Inputs/Overview
+The chloride inputs in the MT3D model consist of zones of different hydraulic conductivity (K). Different areas across the county will have different chloride leaching rates based on the amount of chloride deposited, as well as the specific K. First, K is used to quantify areas of higher or lower recharge rates. Those areas include geologic units, roadways, and municipalities. 
+
+Roadways and municipalities represent areas of high chloride deposition. Therefore, the K of roadways and municipalities will be higher indicating that the areas have high chloride leaching rates. 
+
+![image](https://user-images.githubusercontent.com/97977450/165827822-612d258a-9139-45b0-8213-7b0d56195b39.png)
+
+![image](https://user-images.githubusercontent.com/97977450/165827842-d0854ce5-2f37-43bc-9b8a-9465b48c6443.png)
+
+![image](https://user-images.githubusercontent.com/97977450/165827869-c0453fb2-2dbb-418e-9f0c-690a902d6ab8.png)
+
+![image](https://user-images.githubusercontent.com/97977450/165827883-b6f6140b-a5dc-40da-949a-2f7ff58a2bb6.png)
+
+![image](https://user-images.githubusercontent.com/97977450/165827899-3d2800d7-1fc3-4065-b5ab-ca8fe7a625a4.png)
 # Expected Ecological Effects of Salting Operations in Snowy Regions and McHenry County
 
 The United States Geological Service (USGS) has conducted research (2010) under The National Water Quality Assessment Program at 9 urban sites across the U.S.. Congress authorized the program so that trends in water resources that are vital to the national interest: aquatic ecosystems, water supply, and economic growth would be understood and  protected.  USGS thought that urban development was an important factor in landscape change and in the summary report forward stated ”80% of Americans lived in urban areas,  two thirds of U.S. estuaries are impacted by nutrients and dead zones that no longer fully support healthy fish and other aquatic communities. Forty-two percent of the Nation’s streams are in poor or degraded condition compared to reference conditions. Eighty percent of urban streams have at least one pesticide that exceeds criteria to protect aquatic life. Groundwater from about 20 percent of public and domestic wells—which serve more than 150 million people—contains at least one contaminant at a level of potential health concern” (Coles et al., 2012).  Apparently USGS has found a change in our social structure affecting water quality. A major finding of this report was that chloride accumulation was observed in groundwater and streams even in warmer climates where road deicing was rare. This accumulation may persist for seasons as warmer climates have low flow periods or permanent as in the case of greater loading observed in colder climates. Circular 1317 is a wonderful initial survey of urban effects on water and has wonderful sections and references out to other USGS reports on chemistry, hydrological effects, and many others…, of urban development. As an example, Figures 1-3 of Circular 1373 is presented below.
