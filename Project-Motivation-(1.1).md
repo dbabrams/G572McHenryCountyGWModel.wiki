@@ -47,6 +47,7 @@ Abrams D. (video 2). Pre-empting a water crisis in northeastern Illinois. a Pres
 
 Meyer S. Abrams D. st al.  (2013). Groundwater Simulation Modeling and Potentiometric Surface Mapping, McHenry County, Illinois. Illinois Water Survey. Contract Report 2013-06
 
+
 # Water Levels and Monitoring Sites
 An extensive study on the monitoring wells and groundwater of McHenry County, Illinois was completed by the USGS and Amy Gahala in 2017. Data from a countywide network of 44 monitoring wells were analyzed using continuous water-level data from 2009-2014. Water levels in the sand and gravel aquifers of McHenry County are sensitive to natural influences like precipitation, seasonal and annual variations, barometric pressure, and pumping. 
 
