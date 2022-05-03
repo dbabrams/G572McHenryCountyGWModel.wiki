@@ -78,5 +78,4 @@ Add paragraphs about water quality
 
 ## References
 Gahala, A.M., 2017, Hydrogeology and water quality of sand and gravel aquifers in McHenry County, Illinois, 2009–14, and comparison to conditions in 1979: U.S. Geological Survey Scientific Investigations Report 2017–5112, 91 p., https://doi.org/10.3133/sir20175112.
-***
 
